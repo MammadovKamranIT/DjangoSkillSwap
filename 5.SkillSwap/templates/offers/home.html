@@ -1,0 +1,32 @@
+{%extends 'base.html'%}
+{% block content %}
+    <h1>
+       Welcome to Skills exchange platform
+    </h1>
+
+
+        <p>
+        Here, you can exchange your skills
+        </p>
+
+
+        <div class="actions">
+
+            {% comment %} <a
+                class="action-link"
+                href="{% url 'offers:offers_list' %}"
+            >
+                List of offers
+            </a> {% endcomment %}
+
+
+            <a
+                class="action-link"
+                href="{% url 'offers:offers_create'%}"
+            >
+                Create an offer
+            </a>
+
+        </div>
+
+{% endblock %}

@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+
+{% block title %}
+    {% if offer %}
+        {{ offer.title }}
+    {% else %}
+        offer was not found
+    {% endif %}
+{% endblock %}
+
+{% block content %}
+{% if offer %}
+    <h1>{{ offer.title|title }}</h1>
+    <div class="offer-content">
+    <strong>Content: </strong>{{offer.content|truncatechars:15}}
+    
+    </div>
+
+
+    <div class="offer-meta-block">
+        <p class="offer-meta">
+            <span class="meta-label">Категория</span>
+            <span class="meta-badge">{{ offer.category }}</span>
+        </p>
+
+        <p class="offer-meta">
+            <span class="meta-label">Теги</span>
+            <span class="tag-list">
+                {% for tag in offer.tags.all %}
+                    <span class="tag-chip">{{ tag }}</span>
+                {% endfor %}
+            </span>
+        </p>
+
+        <p class="offer-meta">
+            <span class="date-stamp">
+{#        {{ offer.created_at|date:"d/m/Y" }}#}
+{#        {{ offer.created_at|date:"d.m.Y H:i" }}#}
+                {{ offer.created_at|date:"j F Y" }}
+            </span>
+        </p>
+    </div>
+    {% else %}cd
+    <p class="empty-message">Предложение не найдено</p>
+{% endif %}
+<div class="actions">
+    <a class="action-link" href="{% url 'offers:offers_update' offer.id 'link_e' %}">Edit</a>
+	<a class="action-link" href="{% url 'offers:offers_delete' offer.id %}">Delete</a>
+	<a class="action-link" href="{% url 'offers:offers_list' source='link_c' %}">Вернуться к списку</a>
+</div>
+{% endblock %}
+
+	

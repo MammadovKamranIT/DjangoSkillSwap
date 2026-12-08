@@ -1,0 +1,56 @@
+{% extends "base.html" %}
+
+{% block title %}
+    Список предложений
+{% endblock %}
+
+{% block content %}
+{%with total=offers|length%}
+
+
+<h1>List of offers - {{total}} pieces</h1>
+{%endwith%}
+<ul>
+
+	{%for offer in offers%}
+	
+	<li>
+		<a href ="{% url 'offers:offers_detail' offer.id %}">
+			<span class="offer-title">{{ offer.title }}</span>
+		</a>
+			
+        <div class="offer-meta">
+
+            <span class="meta-label">Категория</span>
+
+            <span class="meta-badge">{{ offer.category }}</span>
+
+            <span class="meta-label">Теги</span>
+
+            {% for tag in offer.tags.all %}
+
+            <span class="tag-chip">{{ tag }}</span>
+
+            {% endfor %}
+
+            {% if source == 'link_b' %}
+
+            <form method="post" action="{% url 'offers:send_swap_request' offer.id %}">
+                {% csrf_token %}
+                <button type="submit" class="btn btn-primary">Send a request</button>
+            </form>
+
+            {% endif %}
+
+
+        </div>
+
+	</li>
+
+		{% empty %}
+	<li class="empty-message">Список предложений пуст</li>
+
+{% endfor %}
+</ul>
+
+{% endblock %}
