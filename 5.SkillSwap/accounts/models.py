@@ -9,5 +9,7 @@ class Profile(models.Model):
     # The image field connects directly to Cloudinary storage
   profile_image = CloudinaryField('image', folder='profile_pics/', blank=True, null=True)
 
+ 
+
   def __cl_init__(self):
         return f"{self.user.username}'s Profile"

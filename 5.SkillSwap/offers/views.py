@@ -7,10 +7,15 @@ from offers.forms import ContactForm, OfferForm
 from offers.models import Offer, Category
 from django.contrib.auth.decorators import login_required
 from .models import SwapRequest
+import os
+from dotenv import load_dotenv
 
 def index(request: HttpRequest):
 
+   
     return render(request, 'offers/home.html')
+
+
 
 
 def about(request: HttpRequest):
@@ -200,5 +205,6 @@ def delete_swap_request(request, request_id):
     request.delete()
 
 
-    return redirect('offers:requests') 
-  
+    return redirect('offers:requests')
+
+
