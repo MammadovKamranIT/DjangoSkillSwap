@@ -21,7 +21,7 @@ class ContactForm(forms.Form):
 class OfferForm(forms.ModelForm):
     class Meta:
         model = Offer
-        fields = ['title','content', 'category','tags']
+        fields = ['title','content', 'category','tags', 'offer_image']
 
         labels = {
 
@@ -29,6 +29,7 @@ class OfferForm(forms.ModelForm):
             'content': "Content",
             'category': "Category",
             'tag': "Tags",
+            'offer_image': "Offer Image"
         }
 
 
@@ -39,7 +40,7 @@ class OfferForm(forms.ModelForm):
         "title": forms.TextInput(),
         'content': forms.Textarea(attrs={'rows':6}),
         'category':forms.Select(), 
-        'tags':forms.SelectMultiple()
+        'tags':forms.SelectMultiple(),
                                                                                    
         }
 

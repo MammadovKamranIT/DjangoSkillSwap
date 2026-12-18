@@ -1,5 +1,6 @@
 from django.conf import settings
 from django.db import models
+from cloudinary.models import CloudinaryField
 
 
 class Category(models.Model):
@@ -70,6 +71,9 @@ class Offer(models.Model):
             
           
      )
+
+
+    offer_image = CloudinaryField('image', folder='profile_pics/', blank=True, null=True)
 
 
     class Meta:

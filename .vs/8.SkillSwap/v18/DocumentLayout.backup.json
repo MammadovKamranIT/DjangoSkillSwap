@@ -3,12 +3,48 @@
   "WorkspaceRootPath": "C:\\Users\\User\\Home\\Programming\\STEP IT\\15.PythonApps\\8.SkillSwap\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\Home\\Programming\\STEP IT\\15.PythonApps\\8.SkillSwap\\5.SkillSwap\\.env||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:5.SkillSwap\\.env||{8B382828-6202-11D1-8870-0000F87579D2}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\Home\\Programming\\STEP IT\\15.PythonApps\\8.SkillSwap\\5.SkillSwap\\templates\\offers\\offers_list.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:5.SkillSwap\\templates\\offers\\offers_list.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\Home\\Programming\\STEP IT\\15.PythonApps\\8.SkillSwap\\5.SkillSwap\\offers\\migrations\\0004_auto_20261209_0057.py||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:5.SkillSwap\\offers\\migrations\\0004_auto_20261209_0057.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\Home\\Programming\\STEP IT\\15.PythonApps\\8.SkillSwap\\5.SkillSwap\\templates\\accounts\\dashboard.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:5.SkillSwap\\templates\\accounts\\dashboard.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\Home\\Programming\\STEP IT\\15.PythonApps\\8.SkillSwap\\5.SkillSwap\\accounts\\views.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:5.SkillSwap\\accounts\\views.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\Home\\Programming\\STEP IT\\15.PythonApps\\8.SkillSwap\\5.SkillSwap\\templates\\accounts\\register.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:5.SkillSwap\\templates\\accounts\\register.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\Home\\Programming\\STEP IT\\15.PythonApps\\8.SkillSwap\\5.SkillSwap\\offers\\views.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:5.SkillSwap\\offers\\views.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\Home\\Programming\\STEP IT\\15.PythonApps\\8.SkillSwap\\5.SkillSwap\\offers\\forms.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:5.SkillSwap\\offers\\forms.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\Home\\Programming\\STEP IT\\15.PythonApps\\8.SkillSwap\\5.SkillSwap\\accounts\\forms.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:5.SkillSwap\\accounts\\forms.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\Home\\Programming\\STEP IT\\15.PythonApps\\8.SkillSwap\\5.SkillSwap\\offers\\models.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:5.SkillSwap\\offers\\models.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\Home\\Programming\\STEP IT\\15.PythonApps\\8.SkillSwap\\5.SkillSwap\\offers\\admin.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:5.SkillSwap\\offers\\admin.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\Home\\Programming\\STEP IT\\15.PythonApps\\8.SkillSwap\\5.SkillSwap\\accounts\\models.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:5.SkillSwap\\accounts\\models.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\Home\\Programming\\STEP IT\\15.PythonApps\\8.SkillSwap\\5.SkillSwap\\templates\\offers\\offer_create.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:5.SkillSwap\\templates\\offers\\offer_create.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     }
   ],
   "DocumentGroupContainers": [
@@ -17,8 +53,8 @@
       "VerticalTabListWidth": 256,
       "DocumentGroups": [
         {
-          "DockedHeight": 268,
-          "SelectedChildIndex": 3,
+          "DockedHeight": 107,
+          "SelectedChildIndex": -1,
           "Children": [
             {
               "$type": "Bookmark",
@@ -33,24 +69,14 @@
               "Name": "ST:705055851:0:{bf84ea66-d821-4dba-b1b1-2777d8574775}"
             },
             {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": ".env",
-              "DocumentMoniker": "C:\\Users\\User\\Home\\Programming\\STEP IT\\15.PythonApps\\8.SkillSwap\\5.SkillSwap\\.env",
-              "RelativeDocumentMoniker": "5.SkillSwap\\.env",
-              "ToolTip": "C:\\Users\\User\\Home\\Programming\\STEP IT\\15.PythonApps\\8.SkillSwap\\5.SkillSwap\\.env",
-              "RelativeToolTip": "5.SkillSwap\\.env",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2026-12-16T16:59:10.575Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%3"
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
             }
           ]
         },
         {
-          "DockedHeight": 97,
-          "SelectedChildIndex": 9,
+          "DockedHeight": 258,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Bookmark",
@@ -69,12 +95,148 @@
               "Name": "ST:8:0:{fabf9319-47eb-497e-b8f6-d9f73fba5f55}"
             },
             {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "dashboard.html",
+              "DocumentMoniker": "C:\\Users\\User\\Home\\Programming\\STEP IT\\15.PythonApps\\8.SkillSwap\\5.SkillSwap\\templates\\accounts\\dashboard.html",
+              "RelativeDocumentMoniker": "5.SkillSwap\\templates\\accounts\\dashboard.html",
+              "ToolTip": "C:\\Users\\User\\Home\\Programming\\STEP IT\\15.PythonApps\\8.SkillSwap\\5.SkillSwap\\templates\\accounts\\dashboard.html",
+              "RelativeToolTip": "5.SkillSwap\\templates\\accounts\\dashboard.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-12-17T22:20:34.485Z",
+              "OwnerCaption": "%3"
             },
             {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{f37f5141-198e-4181-9582-7b026ee8f915}"
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "offers_list.html",
+              "DocumentMoniker": "C:\\Users\\User\\Home\\Programming\\STEP IT\\15.PythonApps\\8.SkillSwap\\5.SkillSwap\\templates\\offers\\offers_list.html",
+              "RelativeDocumentMoniker": "5.SkillSwap\\templates\\offers\\offers_list.html",
+              "ToolTip": "C:\\Users\\User\\Home\\Programming\\STEP IT\\15.PythonApps\\8.SkillSwap\\5.SkillSwap\\templates\\offers\\offers_list.html",
+              "RelativeToolTip": "5.SkillSwap\\templates\\offers\\offers_list.html",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABUAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-12-17T22:19:51.325Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "forms.py",
+              "DocumentMoniker": "C:\\Users\\User\\Home\\Programming\\STEP IT\\15.PythonApps\\8.SkillSwap\\5.SkillSwap\\accounts\\forms.py",
+              "RelativeDocumentMoniker": "5.SkillSwap\\accounts\\forms.py",
+              "ToolTip": "C:\\Users\\User\\Home\\Programming\\STEP IT\\15.PythonApps\\8.SkillSwap\\5.SkillSwap\\accounts\\forms.py",
+              "RelativeToolTip": "5.SkillSwap\\accounts\\forms.py",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2026-12-17T15:27:25.2Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "offer_create.html",
+              "DocumentMoniker": "C:\\Users\\User\\Home\\Programming\\STEP IT\\15.PythonApps\\8.SkillSwap\\5.SkillSwap\\templates\\offers\\offer_create.html",
+              "RelativeDocumentMoniker": "5.SkillSwap\\templates\\offers\\offer_create.html",
+              "ToolTip": "C:\\Users\\User\\Home\\Programming\\STEP IT\\15.PythonApps\\8.SkillSwap\\5.SkillSwap\\templates\\offers\\offer_create.html",
+              "RelativeToolTip": "5.SkillSwap\\templates\\offers\\offer_create.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-12-17T15:01:18.912Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "register.html",
+              "DocumentMoniker": "C:\\Users\\User\\Home\\Programming\\STEP IT\\15.PythonApps\\8.SkillSwap\\5.SkillSwap\\templates\\accounts\\register.html",
+              "RelativeDocumentMoniker": "5.SkillSwap\\templates\\accounts\\register.html",
+              "ToolTip": "C:\\Users\\User\\Home\\Programming\\STEP IT\\15.PythonApps\\8.SkillSwap\\5.SkillSwap\\templates\\accounts\\register.html",
+              "RelativeToolTip": "5.SkillSwap\\templates\\accounts\\register.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-12-17T14:59:55.548Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "views.py",
+              "DocumentMoniker": "C:\\Users\\User\\Home\\Programming\\STEP IT\\15.PythonApps\\8.SkillSwap\\5.SkillSwap\\offers\\views.py",
+              "RelativeDocumentMoniker": "5.SkillSwap\\offers\\views.py",
+              "ToolTip": "C:\\Users\\User\\Home\\Programming\\STEP IT\\15.PythonApps\\8.SkillSwap\\5.SkillSwap\\offers\\views.py",
+              "RelativeToolTip": "5.SkillSwap\\offers\\views.py",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAAAFQAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2026-12-17T13:22:31.409Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "views.py",
+              "DocumentMoniker": "C:\\Users\\User\\Home\\Programming\\STEP IT\\15.PythonApps\\8.SkillSwap\\5.SkillSwap\\accounts\\views.py",
+              "RelativeDocumentMoniker": "5.SkillSwap\\accounts\\views.py",
+              "ToolTip": "C:\\Users\\User\\Home\\Programming\\STEP IT\\15.PythonApps\\8.SkillSwap\\5.SkillSwap\\accounts\\views.py",
+              "RelativeToolTip": "5.SkillSwap\\accounts\\views.py",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2026-12-17T14:50:32.219Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "models.py",
+              "DocumentMoniker": "C:\\Users\\User\\Home\\Programming\\STEP IT\\15.PythonApps\\8.SkillSwap\\5.SkillSwap\\accounts\\models.py",
+              "RelativeDocumentMoniker": "5.SkillSwap\\accounts\\models.py",
+              "ToolTip": "C:\\Users\\User\\Home\\Programming\\STEP IT\\15.PythonApps\\8.SkillSwap\\5.SkillSwap\\accounts\\models.py",
+              "RelativeToolTip": "5.SkillSwap\\accounts\\models.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2026-12-17T14:46:17.283Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "admin.py",
+              "DocumentMoniker": "C:\\Users\\User\\Home\\Programming\\STEP IT\\15.PythonApps\\8.SkillSwap\\5.SkillSwap\\offers\\admin.py",
+              "RelativeDocumentMoniker": "5.SkillSwap\\offers\\admin.py",
+              "ToolTip": "C:\\Users\\User\\Home\\Programming\\STEP IT\\15.PythonApps\\8.SkillSwap\\5.SkillSwap\\offers\\admin.py",
+              "RelativeToolTip": "5.SkillSwap\\offers\\admin.py",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2026-12-17T14:45:10.457Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "models.py",
+              "DocumentMoniker": "C:\\Users\\User\\Home\\Programming\\STEP IT\\15.PythonApps\\8.SkillSwap\\5.SkillSwap\\offers\\models.py",
+              "RelativeDocumentMoniker": "5.SkillSwap\\offers\\models.py",
+              "ToolTip": "C:\\Users\\User\\Home\\Programming\\STEP IT\\15.PythonApps\\8.SkillSwap\\5.SkillSwap\\offers\\models.py",
+              "RelativeToolTip": "5.SkillSwap\\offers\\models.py",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAAEcAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2026-12-17T13:24:14.93Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "forms.py",
+              "DocumentMoniker": "C:\\Users\\User\\Home\\Programming\\STEP IT\\15.PythonApps\\8.SkillSwap\\5.SkillSwap\\offers\\forms.py",
+              "RelativeDocumentMoniker": "5.SkillSwap\\offers\\forms.py",
+              "ToolTip": "C:\\Users\\User\\Home\\Programming\\STEP IT\\15.PythonApps\\8.SkillSwap\\5.SkillSwap\\offers\\forms.py",
+              "RelativeToolTip": "5.SkillSwap\\offers\\forms.py",
+              "ViewState": "AgIAABIAAAAAAAAAAAAcwCoAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2026-12-17T14:19:34.107Z",
+              "OwnerCaption": "%3"
             },
             {
               "$type": "Bookmark",
@@ -89,20 +251,6 @@
               "Name": "ST:5:0:{fabf9319-47eb-497e-b8f6-d9f73fba5f55}"
             },
             {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "0004_auto_20261209_0057.py",
-              "DocumentMoniker": "C:\\Users\\User\\Home\\Programming\\STEP IT\\15.PythonApps\\8.SkillSwap\\5.SkillSwap\\offers\\migrations\\0004_auto_20261209_0057.py",
-              "RelativeDocumentMoniker": "5.SkillSwap\\offers\\migrations\\0004_auto_20261209_0057.py",
-              "ToolTip": "C:\\Users\\User\\Home\\Programming\\STEP IT\\15.PythonApps\\8.SkillSwap\\5.SkillSwap\\offers\\migrations\\0004_auto_20261209_0057.py",
-              "RelativeToolTip": "5.SkillSwap\\offers\\migrations\\0004_auto_20261209_0057.py",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAAABYAAAAZAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
-              "WhenOpened": "2026-12-16T18:26:24.505Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%3"
-            },
-            {
               "$type": "Bookmark",
               "Name": "ST:3:0:{fabf9319-47eb-497e-b8f6-d9f73fba5f55}"
             },
@@ -113,6 +261,14 @@
             {
               "$type": "Bookmark",
               "Name": "ST:1:0:{fabf9319-47eb-497e-b8f6-d9f73fba5f55}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{f37f5141-198e-4181-9582-7b026ee8f915}"
             }
           ]
         },

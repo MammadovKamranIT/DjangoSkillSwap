@@ -1,3 +1,5 @@
+import stat
+
 from django.contrib import messages
 from django.db.models import Q
 from django.http import HttpRequest, HttpResponse, HttpResponseForbidden, request
@@ -41,7 +43,9 @@ def offers_view_list(request: HttpRequest | None = None, source : str | None = N
    
         elif source == 'link_b':
             offers = Offer.objects.exclude(Q(author=request.user) | Q(status__in=['draft', 'pending', 'rejected']))
+            print(f"offer:{offers}")
             return render(request, 'offers/offers_list.html', {'offers': offers,  'source': source})
+            
 
         else:
             offers = Offer.objects.filter(author=request.user) 
@@ -55,7 +59,9 @@ def offers_view_list(request: HttpRequest | None = None, source : str | None = N
             
         else: 
             
-            offers = Offer.objects.filter(status=['accepted'])
+            offers = Offer.objects.filter(status='published')
+
+     
             return render(request, 'offers/offers_list.html', {'offers': offers})
     
 
@@ -75,7 +81,7 @@ def offers_create (
         request: HttpRequest
 ) -> HttpResponse:
     if request.method == 'POST':
-        form = OfferForm(request.POST)
+        form = OfferForm(request.POST, request.FILES)
         if form.is_valid():
             offer = form.save(commit=False)
             offer.author = request.user
@@ -105,6 +111,8 @@ def offers_update(
         form = OfferForm(request.POST, instance=offer)
         if form.is_valid():
             form.save()
+            offer.status='draft'
+            offer.save()
             messages.success(request, "Offer updated")
             return redirect ('offers:offers_detail', offer_id=offer.pk)
       

@@ -4,8 +4,10 @@
     "\\5.SkillSwap",
     "\\5.SkillSwap\\accounts",
     "\\5.SkillSwap\\offers",
-    "\\5.SkillSwap\\offers\\migrations"
+    "\\5.SkillSwap\\templates",
+    "\\5.SkillSwap\\templates\\accounts",
+    "\\5.SkillSwap\\templates\\offers"
   ],
-  "SelectedNode": "\\5.SkillSwap\\offers\\migrations\\0004_auto_20261209_0057.py",
+  "SelectedNode": "\\5.SkillSwap\\templates\\accounts\\dashboard.html",
   "PreviewInSolutionExplorer": true
 }

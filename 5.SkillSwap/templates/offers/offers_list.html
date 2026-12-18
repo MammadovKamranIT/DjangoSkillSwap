@@ -14,11 +14,16 @@
 
 	{%for offer in offers%}
 	
-	<li>
-		<a href ="{% url 'offers:offers_detail' offer.id %}">
-			<span class="offer-title">{{ offer.title }}</span>
-		</a>
-			
+    <li>
+        <div class="profile-container">
+            <!-- Renders the Cloudinary hosted URL -->
+            <img src="{{ offer.offer_image.url }}" alt="{{ "no image" }}" class="avatar-img">
+
+        </div>
+        <a href="{% url 'offers:offers_detail' offer.id %}">
+            <span class="offer-title">{{ offer.title }}</span>
+        </a>
+
         <div class="offer-meta">
 
             <span class="meta-label">Категория</span>
@@ -45,7 +50,7 @@
 
         </div>
 
-	</li>
+    </li>
 
 		{% empty %}
 	<li class="empty-message">No offers</li>
