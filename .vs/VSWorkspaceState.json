@@ -1,13 +1,11 @@
 {
   "ExpandedNodes": [
     "",
-    "\\5.SkillSwap",
-    "\\5.SkillSwap\\accounts",
-    "\\5.SkillSwap\\offers",
-    "\\5.SkillSwap\\templates",
-    "\\5.SkillSwap\\templates\\accounts",
-    "\\5.SkillSwap\\templates\\offers"
+    "\\6.SkillSwap",
+    "\\6.SkillSwap\\offers",
+    "\\6.SkillSwap\\templates",
+    "\\6.SkillSwap\\templates\\offers"
   ],
-  "SelectedNode": "\\5.SkillSwap\\templates\\accounts\\dashboard.html",
+  "SelectedNode": "\\6.SkillSwap\\offers\\models.py",
   "PreviewInSolutionExplorer": true
 }

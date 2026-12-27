@@ -1,0 +1,75 @@
+{% extends "base.html" %}
+
+{% block title %}
+    {% if offer %}
+        {{ offer.title }}
+    {% else %}
+        offer was not found
+    {% endif %}
+{% endblock %}
+
+{% block content %}
+{% if offer %}
+    <h1>{{ offer.title|title }}</h1>
+    <div class="offer-content">
+    <strong>Content: </strong>{{offer.content}}
+    
+    </div>
+
+
+    <div class="offer-meta-block">
+        <p class="offer-meta">
+            <span class="meta-label">Category</span>
+            <span class="meta-badge">{{ offer.category }}</span>
+        </p>
+
+        <p class="offer-meta">
+            <span class="meta-label">Tags</span>
+            <span class="tag-list">
+                {% for tag in offer.tags.all %}
+                <span class="tag-chip">{{ tag }}</span>
+                {% endfor %}
+            </span>
+            <span class="meta-label">Level: </span>
+            <span class="meta-badge">
+                {{ offer.level}}
+            </span>
+            <span class="meta-label">Format: </span>
+            <span class="meta-badge">
+                {{ offer.format}}
+            </span>
+        </p>
+        <p class="offer-meta">
+            <span class="meta-label">Rating: </span>
+            <span class="meta-badge">
+                {{ offer.avg_rating|floatformat:1 }} / 5.0 ({{ offer.review_count }} reviews)
+            </span>
+        </p>
+
+        <p class="offer-meta">
+            <span class="date-stamp">
+
+                {{ offer.created_at|date:"j F Y" }}
+            </span>
+        </p>
+        {% if form %}
+        <form method="post">
+            {% csrf_token %}
+            {{ form.as_p }}
+            <button type="submit">
+                Submit
+            </button>
+        </form>
+        {% endif %}
+    </div>
+    {% else %}cd
+    <p class="empty-message">Offer was not found</p>
+{% endif %}
+<div class="actions">
+    <a class="action-link" href="{% url 'offers:offers_update' offer.id 'link_e' %}">Edit</a>
+	<a class="action-link" href="{% url 'offers:offers_delete' offer.id %}">Delete</a>
+	<a class="action-link" href="{% url 'offers:offers_list' source='link_c' %}">Return to the list</a>
+</div>
+{% endblock %}
+
+	

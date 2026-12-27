@@ -1,0 +1,65 @@
+{% extends "base.html" %}
+
+{% block title %}
+    Список предложений
+{% endblock %}
+
+{% block content %}
+{%with total=offers|length%}
+
+
+<h1>List of offers - {{total}} pieces</h1>
+{%endwith%}
+<ul>
+
+	{%for offer in offers%}
+	
+    <li>
+        <div class="profile-container">
+            <!-- Renders the Cloudinary hosted URL -->
+            <img src="{{ offer.offer_image.url }}" alt="{{ "no image" }}" class="avatar-img">
+
+        </div>
+        <a href="{% url 'offers:offers_detail' offer.id %}">
+            <span class="offer-title">{{ offer.title }}</span>
+        </a>
+
+        <div class="offer-meta">
+
+            <span class="meta-label">Категория</span>
+
+            <span class="meta-badge">{{ offer.category }}</span>
+
+            <span class="meta-label">Теги</span>
+
+            {% for tag in offer.tags.all %}
+
+            <span class="tag-chip">{{ tag }}</span>
+
+            {% endfor %}
+
+            <span class="meta-label">Review</span>
+
+            <span class="meta-badge">{{ offer.avg_rating|floatformat:1 }} / 5.0 ({{ offer.review_count }} reviews)</span>
+
+            {% if source == 'link_b' %}
+
+            <form method="post" action="{% url 'offers:send_swap_request' offer.id %}">
+                {% csrf_token %}
+                <button type="submit" class="btn btn-primary">Send a request</button>
+            </form>
+
+            {% endif %}
+
+
+        </div>
+
+    </li>
+
+		{% empty %}
+	<li class="empty-message">No offers</li>
+
+{% endfor %}
+</ul>
+
+{% endblock %}
