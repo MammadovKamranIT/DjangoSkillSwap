@@ -10,9 +10,9 @@ Delete
     <h1>Delete offer - {{offer.title}}?</h1>
     <form method="post">
         {%csrf_token%}
-        <button type ="submit">Да удалить</button>
+        <button type ="submit">Yes delete</button>
         <div class="actions">
-            <a class="action-link" href="{% url 'offers:offers_list'  source='link_d' %}">Отменить и вернуться к списку</a>
+            <a class="action-link" href="{% url 'offers:offers_list'  source='link_d' %}">Cancel and return to the list</a>
         </div>
     </form>
 {%endblock%}

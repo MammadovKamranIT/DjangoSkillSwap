@@ -87,7 +87,7 @@ def remove_superuser(apps, schema_editor):
 class Migration(migrations.Migration):
 
     dependencies = [
-        ('offers', '0003_alter_offer_status'),
+        ('offers', '0001_initial'),
     ]
 
     operations = [

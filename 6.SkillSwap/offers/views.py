@@ -58,8 +58,21 @@ def offers_view_list(request: HttpRequest, source : str | None = None ) -> HttpR
             offers = Offer.objects.exclude(Q(author=request.user) | Q(status__in=['draft', 'pending', 'rejected'])).annotate(
             avg_rating=Coalesce(Avg("reviews__rating"), 0.0, output_field=FloatField()),review_count=Count("reviews"),).order_by("-avg_rating")
 
+           
+
+            if request.user.is_authenticated:
+                has_requested = SwapRequest.objects.filter(
+                    sender=request.user,
+                    status__in=['pending', 'accepted', 'completed']
+                ).exists()
+
+                has_requested = set(
+    SwapRequest.objects.filter(sender=request.user).values_list("requested_skill", flat=True)
+)
+
+                         
   
-            return render(request, 'offers/offers_list.html', {'offers': offers,  'source': source})
+            return render(request, 'offers/offers_list.html', {'offers': offers,  'source': source, 'has_requested': has_requested})
             
 
         else:
@@ -93,15 +106,20 @@ def offers_detail (request: HttpRequest, offer_id: int) -> HttpResponse:
 
     offer = get_object_or_404(Offer.objects.select_related('author', "category").prefetch_related('tags'), pk=offer_id)
    
-    
-    
-    if SwapRequest.objects.filter(requested_skill=offer, sender=request.user, status='completed').exists():
 
+
+    
+    if SwapRequest.objects.filter(requested_skill=offer, sender=request.user, status='Completed').exists():
+        
+        print(f"user: {request.user}")
        
         if OfferReview.objects.filter(offer=offer, reviewer=request.user).exists():
             messages.warning(request, "you have already reviewed this offer.")
+            print(f"user1: {request.user}")
             return render(request, 'offers/offer_detail.html', {'offer': offer})
+        
 
+        
         if request.method == "post":
             form = OfferReviewForm(request.post)
             if form.is_valid():
@@ -114,7 +132,8 @@ def offers_detail (request: HttpRequest, offer_id: int) -> HttpResponse:
         else:
             form = OfferReviewForm()
 
-        return render(request, 'offers/offer_detail.html',{"form": form, "offer": offer})
+
+        return render(request, 'offers/offer_detail.html', {'offer': offer, 'form': form})
 
 
 
@@ -191,7 +210,7 @@ def offers_delete (
 
 
 @login_required
-def send_swap_request(request, offer_id):
+def send_swap_request(request, offer_id, source):
   
     if request.method == 'POST':
        
@@ -199,20 +218,49 @@ def send_swap_request(request, offer_id):
         
         receiver = offer.author
         
+        if source == 'sr':
+            
+            SwapRequest.objects.create(
+
+                sender=request.user,
+                receiver=receiver,
+                requested_skill=offer
+    
+            )
+
+
+        elif source == 'cr':
 
             
-        SwapRequest.objects.create(
+            SwapRequest.objects.filter(
 
-            sender=request.user,
-            receiver=receiver,
-            requested_skill=offer
+                sender=request.user,
+                receiver=receiver,
+                requested_skill=offer
+         
     
-        )
+            ).delete()
+
+
+        
+        if request.user.is_authenticated:
+
+            has_requested = SwapRequest.objects.filter(
+                sender=request.user,
+                status__in=['pending', 'accepted', 'completed']
+            ).exists()
+
+            has_requested = set(SwapRequest.objects.filter(sender=request.user).values_list("requested_skill", flat=True))
+
+
+
+
         
         source = 'link_b'
 
         offers = Offer.objects.exclude(author=request.user)
-        return render(request, 'offers/offers_list.html', {'offers': offers, 'source': source})
+
+        return render (request, 'offers/offers_list.html', {'offers': offers, 'has_requested': has_requested,  'source': source})
   
 
 

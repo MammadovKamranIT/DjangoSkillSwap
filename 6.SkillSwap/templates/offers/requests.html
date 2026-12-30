@@ -19,7 +19,7 @@
 
 	
 			
-			<span class="offer-title">Requested offer: {{request.wanted_skill}} <p> Sender: {{request.sender}}<p> Status:{{request.status}}</span>
+			<span class="offer-title">Requested offer: {{request.requested_skill}} <p> Sender: {{request.sender}}<p> Status:{{request.status}}</span>
 				<a class="action-link" href="{% url 'offers:delete_swap_request' request.id %}">Delete</a>
 
 		
@@ -28,17 +28,23 @@
 
 	<li>
 
-    {% if request.status == 'PENDING' %}
-			<form method="post" action="{% url 'offers:update_request_status' request.id 'ACCEPTED' %}" style="display:inline;">
-				{% csrf_token %}
-				<button type="submit">Accept</button>
-			</form>
-			<form method="post" action="{% url 'offers:update_request_status' request.id 'REJECTED' %}" style="display:inline;">
-				{% csrf_token %}
-				<button type="submit">Reject</button>
-			</form>
+		{% if request.status == 'PENDING' %}
+		<form method="post" action="{% url 'offers:update_request_status' request.id 'ACCEPTED' %}" style="display:inline;">
+			{% csrf_token %}
+			<button type="submit">Accept</button>
+		</form>
+		<form method="post" action="{% url 'offers:update_request_status' request.id 'REJECTED' %}" style="display:inline;">
+			{% csrf_token %}
+			<button type="submit">Reject</button>
+		</form>
 
-	{%endif%}
+		{%endif%}
+		{% if request.status == 'ACCEPTED' %}
+		<form method="post" action="{% url 'offers:update_request_status' request.id 'Completed' %}" style="display:inline;">
+			{% csrf_token %}
+			<button type="submit">Complete</button>
+		</form>
+		{%endif%}
 
 	</li>
 

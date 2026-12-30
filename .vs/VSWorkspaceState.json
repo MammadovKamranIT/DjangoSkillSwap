@@ -1,11 +1,13 @@
 {
   "ExpandedNodes": [
     "",
+    "\\5.SkillSwap\\offers",
     "\\6.SkillSwap",
+    "\\6.SkillSwap\\accounts\\migrations",
     "\\6.SkillSwap\\offers",
-    "\\6.SkillSwap\\templates",
-    "\\6.SkillSwap\\templates\\offers"
+    "\\6.SkillSwap\\offers\\migrations",
+    "\\6.SkillSwap\\offers\\migrations\\__pycache__"
   ],
-  "SelectedNode": "\\6.SkillSwap\\offers\\models.py",
+  "SelectedNode": "\\6.SkillSwap\\offers\\views.py",
   "PreviewInSolutionExplorer": true
 }

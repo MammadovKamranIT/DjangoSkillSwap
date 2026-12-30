@@ -114,13 +114,6 @@ class Offer(models.Model):
     def __str__(self):
         return self.title
 
-
-    @property
-    def average_rating(self):
-        # Useful for single-object detail pages if not annotated
-        result = self.reviews.aggregate(avg=Avg("rating"))["avg"]
-        return round(result, 1) if result is not None else 0.0
-
     
 
          
@@ -162,8 +155,16 @@ class SwapRequest(models.Model):
     created_at = models.DateTimeField(auto_now_add=True)
 
     
+
+    class Meta:
+        constraints = [
+            models.UniqueConstraint(
+                fields=['sender', 'requested_skill'],   name="unique_offer_user_review")]
+        verbose_name = 'SwapRequest'
+        verbose_name_plural = 'SwapRequests'
+
+
+
     def __str__(self):
         return f"{self.sender} ↔ {self.receiver} ({self.get_status_display()})"
-
-
 

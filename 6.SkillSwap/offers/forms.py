@@ -47,9 +47,9 @@ class OfferForm(forms.ModelForm):
             'content': forms.Textarea(attrs={'rows':6}),
             'category':forms.Select(), 
             'tags':forms.SelectMultiple(),
-            'format': forms.TypedChoiceField(
+            'format': forms.Select(
                 choices=[('Online','Online'), ('Offline', 'Offline')]),
-            'level': forms.TypedChoiceField(choices=[
+            'level': forms.Select(choices=[
             
                 ('Beginner', 'Beginner'), 
                 ('Intermediate','Intermediate'),
@@ -78,11 +78,11 @@ def clean_title(self):
 
 class OfferReviewForm(forms.ModelForm):
     RATING_CHOICES = [
-        (5),
-        (4),
-        (3),
-        (2),
-        (1),
+        (5, '5'),
+        (4, '4'),
+        (3, '3'),
+        (2, '2'),
+        (1, '1'),
     ]
 
     rating = forms.TypedChoiceField(

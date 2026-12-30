@@ -1,7 +1,7 @@
-{% extends "base.html" %}
+.{% extends "base.html" %}
 
 {% block title %}
-    Список предложений
+    List of offers
 {% endblock %}
 
 {% block content %}
@@ -26,11 +26,11 @@
 
         <div class="offer-meta">
 
-            <span class="meta-label">Категория</span>
+            <span class="meta-label">Category</span>
 
             <span class="meta-badge">{{ offer.category }}</span>
 
-            <span class="meta-label">Теги</span>
+            <span class="meta-label">Тags</span>
 
             {% for tag in offer.tags.all %}
 
@@ -42,11 +42,22 @@
 
             <span class="meta-badge">{{ offer.avg_rating|floatformat:1 }} / 5.0 ({{ offer.review_count }} reviews)</span>
 
-            {% if source == 'link_b' %}
+            {% if source == 'link_b' and offer.id not in has_requested %}
 
-            <form method="post" action="{% url 'offers:send_swap_request' offer.id %}">
+
+            <form method="post" action="{% url 'offers:send_swap_request'  offer.id  'sr' %}">
                 {% csrf_token %}
                 <button type="submit" class="btn btn-primary">Send a request</button>
+            </form>
+
+            {% elif source == 'link_b' and offer.id in has_requested %}
+
+            <span class="meta-label1">The request has sent</span>
+
+
+            <form method="post" action="{% url 'offers:send_swap_request'  offer.id  'cr' %}">
+                {% csrf_token %}
+                <button type="submit" class="btn btn-primary">Cancel the request</button>
             </form>
 
             {% endif %}
