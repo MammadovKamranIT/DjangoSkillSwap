@@ -53,25 +53,38 @@
             </span>
         </p>
         {% if form %}
-            <form method="post">
-                {% csrf_token %}
-                {{ form.as_p }}
-                <button type="submit">
-                    Submit
-                </button>
-            </form>
+        <form method="post">
+            {% csrf_token %}
+            {{ form.as_p }}
+            <button type="submit">
+                Submit
+            </button>
+        </form>
         {% endif %}
+        <div class="actions">
+            {%if request.user == offer.author%}
+            <a class="action-link" href="{% url 'offers:offers_update' offer.id 'link_e' %}">Edit</a>
+            <a class="action-link" href="{% url 'offers:offers_delete' offer.id %}">Delete</a>
+            {% endif %}
+            <a class="action-link" href="{% url 'offers:offers_list' source='link_c' %}">Return to the list</a>
+        </div>
+        <span class="meta-label">Reviews:</span><p>
+            {%for review in reviews%}
+            <span class="meta-badge">
+                Reviewer: {{review.reviewer}}<p>
+                    Comment: {{review.comment}}
+                <p>
+                    Rating: {{review.rating}}
+                <p>
+            </span>
+    </div>
+        {%endfor%}
+
     </div>
     {% else %}cd
     <p class="empty-message">Offer was not found</p>
 {% endif %}
-    <div class="actions">
-        {%if request.user == offer.author%}
-        <a class="action-link" href="{% url 'offers:offers_update' offer.id 'link_e' %}">Edit</a>
-        <a class="action-link" href="{% url 'offers:offers_delete' offer.id %}">Delete</a>
-        {% endif %}
-        <a class="action-link" href="{% url 'offers:offers_list' source='link_c' %}">Return to the list</a>
-    </div>
+  
 {% endblock %}
 
 	

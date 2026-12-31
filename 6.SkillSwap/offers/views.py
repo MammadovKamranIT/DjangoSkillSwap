@@ -16,6 +16,8 @@ from dotenv import load_dotenv
 from django.db.models import Avg, Count, FloatField
 from django.db.models.functions import Coalesce
 
+
+
 def index(request: HttpRequest):
 
    
@@ -23,22 +25,15 @@ def index(request: HttpRequest):
 
 
 
-
 def about(request: HttpRequest):
+
 
     return render(request, 'offers/about.html')
 
 
 
-def contact(request: HttpRequest):
-
-    form = ContactForm()
-    return render(request, 'offers/contact.html', {'form': form})
-
-
 def offers_view_list(request: HttpRequest, source : str | None = None ) -> HttpResponse:
 
-   
     
     if request.user.is_authenticated:
     
@@ -58,7 +53,7 @@ def offers_view_list(request: HttpRequest, source : str | None = None ) -> HttpR
             offers = Offer.objects.exclude(Q(author=request.user) | Q(status__in=['draft', 'pending', 'rejected'])).annotate(
             avg_rating=Coalesce(Avg("reviews__rating"), 0.0, output_field=FloatField()),review_count=Count("reviews"),).order_by("-avg_rating")
 
-           
+    
 
             if request.user.is_authenticated:
                 has_requested = SwapRequest.objects.filter(
@@ -104,40 +99,54 @@ def offers_view_list(request: HttpRequest, source : str | None = None ) -> HttpR
 def offers_detail (request: HttpRequest, offer_id: int) -> HttpResponse:
 
 
-    offer = get_object_or_404(Offer.objects.select_related('author', "category").prefetch_related('tags'), pk=offer_id)
+    offer = Offer.objects.filter(pk=offer_id).annotate(
+            avg_rating=Coalesce(Avg("reviews__rating"), 0.0, output_field=FloatField()),review_count=Count("reviews"),).first()
+    
+
+    reviews = OfferReview.objects.all()
+         
+
+    print(f"user: {request.user}")
    
-
-
     
     if SwapRequest.objects.filter(requested_skill=offer, sender=request.user, status='Completed').exists():
         
-        print(f"user: {request.user}")
+        print(f"user1: {request.user}")
        
         if OfferReview.objects.filter(offer=offer, reviewer=request.user).exists():
             messages.warning(request, "you have already reviewed this offer.")
-            print(f"user1: {request.user}")
-            return render(request, 'offers/offer_detail.html', {'offer': offer})
+            print(f"user2: {request.user}")
+            return render(request, 'offers/offer_detail.html', {'offer': offer, 'reviews': reviews})
         
+        
+        if request.method == "POST":
 
-        
-        if request.method == "post":
-            form = OfferReviewForm(request.post)
+            print(f"user3: {request.user}")
+            form = OfferReviewForm(request.POST) 
             if form.is_valid():
                 review = form.save(commit=False)
                 review.offer = offer
                 review.reviewer = request.user
                 review.save()
-                messages.success(request, "thank you for your review!")
-                return render(request, 'offers/offer_detail.html', {'offer': offer})
+                messages.success(request, "thank you for your review!") 
+               
+                return render(request, 'offers/offer_detail.html', {'offer': offer, 'reviews': reviews})
+      
+           
+
         else:
+
             form = OfferReviewForm()
+            print(f"user4: {request.user}")
+
+            return render(request, 'offers/offer_detail.html', {'offer': offer, 'form': form})
 
 
-        return render(request, 'offers/offer_detail.html', {'offer': offer, 'form': form})
+    return render(request, 'offers/offer_detail.html',{"offer": offer, 'reviews': reviews})
 
 
 
-    return render(request, 'offers/offer_detail.html',{"offer": offer})
+
 
 
 
@@ -179,6 +188,7 @@ def offers_update(
             offer.status='draft'
             offer.save()
             messages.success(request, "Offer updated")
+            print("edit")
             return redirect ('offers:offers_detail', offer_id=offer.pk)
       
     else:
